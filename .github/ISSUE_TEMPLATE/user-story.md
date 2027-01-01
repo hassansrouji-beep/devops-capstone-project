@@ -1,3 +1,8 @@
+---
+name: User Story
+about: Create a user story for this project
+title: '[USER STORY] '
+---
 **As a** [role]  
 **I need** [function]  
 **So that** [benefit]  
